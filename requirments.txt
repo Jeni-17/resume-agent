@@ -1,0 +1,7 @@
+sentence-transformers
+transformers
+torch
+pdfplumber
+python-docx
+scikit-learn
+streamlit
